@@ -1,0 +1,22 @@
+[2026-06-17T12:44:45.452Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.5.0f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 8096 --ipc-path Unity-Upm-8096 -l 2 --log-file 'G:\\Other computers\\My Laptop (1)\\IISc AI\\Chess\\Chess/Logs/upm.log'
+[2026-06-17T12:44:45.499Z][INFO] IPC server started (IPC path=Unity-Upm-8096).
+[2026-06-17T12:44:45.499Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-8096.
+[2026-06-17T12:44:50.012Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-17T12:44:50.166Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-17T12:44:50.179Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-17T12:44:50.262Z][INFO] config:project:get-registries --> 200 (96 ms)
+[2026-06-17T12:44:50.268Z][INFO] project:update-dependencies <-- Request received
+params: {}
+[2026-06-17T12:44:50.350Z][INFO] project:update-dependencies --> 200 (82 ms)
+[2026-06-17T12:44:50.389Z][INFO] project:resolve-packages <-- Request received
+params: {}
+[2026-06-17T12:44:50.814Z][INFO] project:list-packages --> 200 (802 ms)
+[2026-06-17T12:44:50.815Z][INFO] project:list-packages --> 200 (636 ms)
+[2026-06-17T13:24:21.663Z][WARN] Requested version [4.9.3] for package [com.unity.searcher] overridden by minimum version [4.9.4].
+[2026-06-17T13:24:21.666Z][WARN] Requested version [1.8.14] for package [com.unity.burst] overridden by minimum version [1.8.29].
+[2026-06-17T13:24:21.666Z][WARN] Requested version [3.2.0] for package [com.unity.test-framework.performance] overridden by minimum version [3.5.0].
+[2026-06-17T13:24:21.669Z][INFO] project:resolve-packages --> 200 (2371280 ms)
+[2026-06-17T13:25:53.800Z][INFO] Shutting down UnityPackageManager.exe: parent process [8096] is no longer running.

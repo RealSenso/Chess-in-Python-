@@ -1,0 +1,224 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.5/staging' branch; Version is '6000.5.0f1 (88b47c5e7076) revision 8959100'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-offic" at "2026-06-17T12:44:45.074511Z"
+OS: 'Windows 11  (10.0.22631) Professional' Language: 'en' Physical Memory: 15476 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-06-17T12:44:45Z
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Unity.exe
+-createproject
+G:\Other computers\My Laptop (1)\IISc AI\Chess\Chess
+-cloneFromTemplate
+C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Resources\PackageManager\ProjectTemplates\com.unity.template.2d-cross-platform-2d-6.1.4.tgz
+-cloudOrganization
+13469933978723
+-cloudProject
+29fdb0c4-1964-4f38-9e2a-ce76d3554a45
+-cloudEnvironment
+production
+-useHub
+-hubIPC
+-hubSessionId
+d9e50891-5aa0-4a74-a9d8-a9de6365a562
+-accessToken
+eBNwrv15ES01hhrGrB0X9xJ7yxzs-25UqjGABYX429400cf
+G:/Other computers/My Laptop (1)/IISc AI/Chess/chess
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=0"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [17076]  Target information:
+
+Player connection [17076]  * "[IP] 192.168.1.105 [Port] 55504 [Flags] 2 [Guid] 3970915241 [EditorId] 3970915241 [Version] 1048832 [Id] WindowsEditor(7,Constantine) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [17076]  * "[IP] 172.29.192.1 [Port] 55504 [Flags] 2 [Guid] 3970915241 [EditorId] 3970915241 [Version] 1048832 [Id] WindowsEditor(7,Constantine) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [17076] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [17076] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Licensing::Client] Error: HandshakeResponse reported an error:
+	ResponseCode: 505
+	ResponseStatus: Unsupported protocol version '1.18.1'.
+[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-offic"
+[Licensing::IpcConnector] LicenseClient-offic channel disconnected successfully.
+[Licensing::IpcConnector] Channel LicenseClient-offic-6000.5.0 doesn't exist
+[Licensing::Module] Successfully launched the LicensingClient (PId: 20920)
+Starting IPC server.
+Waiting for clients to connect on \\.\pipe\Unity-LicenseClient-offic-6000.5.0, press Ctrl-C to exit.
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-offic-6000.5.0" at "2026-06-17T12:44:46.4138895Z"
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 20920, path: "C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.18.1+9fbee8e
+  Session Id:              17499fcb5dc14913a65652db8695ef1a
+  Correlation Id:          8b8463013726b21ab11f8310498a1978
+  External correlation Id: 8203236118541240030
+  Machine Id:              WYdl1isWrnmCmlPmxg4oh+Na8zA=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-offic-6000.5.0" (connect: 0.37s, validation: 0.20s, handshake: 0.01s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-offic-6000.5.0-notifications" at "2026-06-17T12:44:46.621171Z"
+[Licensing::Module] Connected to LicensingClient (PId: 20920, launch time: 0.00, total connection time: 0.58s)
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token eBNwrv15ES...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 13469933878579-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 1.60s
+[Package Manager] Connected to IPC stream "Upm-8096" after 0.0 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.5.0f1 (88b47c5e7076)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path G:/Other computers/My Laptop (1)/IISc AI/Chess/chess/Assets
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 4060 Ti
+[D3D12 Device Filter] Driver Version: 32.0.16.1047
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 7949 MB
+[D3D12 Device Filter] Processor Count: 12
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeSplitJobs
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4060 Ti (ID=0x2803)
+    Vendor:          NVIDIA
+    VRAM:            7949 MB
+    App VRAM Budget: 7181 MB
+    Driver:          32.0.16.1047
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56096
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.5.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.006013 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.417 seconds
+Domain Reload Profiling: 895ms
+	BeginReloadAssembly (124ms)
+		CreateAndSetChildDomain (7ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (69ms)
+	LoadAllAssembliesAndSetupDomain (260ms)
+		LoadAssemblies (116ms)
+		AnalyzeDomain (192ms)
+			TypeCache.Refresh (190ms)
+				TypeCache.ScanAssembly (178ms)
+	FinalizeReload (421ms)
+		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (76ms)
+			ProcessInitializeOnLoadAttributes (96ms)
+			ProcessInitializeOnLoadMethodAttributes (161ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Done resolving packages in 2371.35 seconds
+[Licensing::Client] Successfully resolved entitlement details
+An error occurred while resolving packages:
+  One or more packages could not be added to the local file system:
+    com.unity.2d.animation: EBADF: bad file descriptor, fstat
+    com.unity.2d.aseprite: EBADF: bad file descriptor, read
+    com.unity.2d.common: EBADF: bad file descriptor, read
+    com.unity.2d.psdimporter: EBADF: bad file descriptor, fstat
+    com.unity.2d.sprite: EBADF: bad file descriptor, copyfile 'C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.2d.sprite\Editor\Assets\LockedOptions@2x.png.meta' -> 'G:\Other computers\My Laptop (1)\IISc AI\Chess\chess\Library\PackageCache\.tmp-16928-qwOMT37OHbLH\package\Editor\Assets\LockedOptions@2x.png.meta'
+    com.unity.2d.spriteshape: TAR_ENTRY_ERROR: UNKNOWN: unknown error, write
+    com.unity.2d.tilemap: EBADF: bad file descriptor, copyfile 'C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.2d.tilemap\Editor\EditorTools\BrushToolsAttribute.cs' -> 'G:\Other computers\My Laptop (1)\IISc AI\Chess\chess\Library\PackageCache\.tmp-16928-ETW6bwqxwVII\package\Editor\EditorTools\BrushToolsAttribute.cs'
+    com.unity.2d.tilemap.extras: EBADF: bad file descriptor, fstat
+    com.unity.2d.tooling: TAR_ENTRY_ERROR: UNKNOWN: unknown error, write
+    com.unity.burst: TAR_ENTRY_ERROR: UNKNOWN: unknown error, write
+    com.unity.collab-proxy: TAR_ENTRY_ERROR: UNKNOWN: unknown error, write
+    com.unity.collections: EBADF: bad file descriptor, copyfile 'C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.collections\Unity.Collections\ConcurrentMask.cs' -> 'G:\Other computers\My Laptop (1)\IISc AI\Chess\chess\Library\PackageCache\.tmp-16928-PU9GyLcm6mF7\package\Unity.Collections\ConcurrentMask.cs'
+    com.unity.ide.rider: TAR_ENTRY_ERROR: UNKNOWN: unknown error, write
+    com.unity.ide.visualstudio: TAR_ENTRY_ERROR: UNKNOWN: unknown error, write
+    com.unity.inputsystem: TAR_ENTRY_ERROR: UNKNOWN: unknown error, write
+    com.unity.multiplayer.center: EBADF: bad file descriptor, copyfile 'C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.multiplayer.center\Editor\Analytics\AnalyticsUtils.cs.meta' -> 'G:\Other computers\My Laptop (1)\IISc AI\Chess\chess\Library\PackageCache\.tmp-16928-lentQjAme15B\package\Editor\Analytics\AnalyticsUtils.cs.meta'
+    com.unity.nuget.mono-cecil: TAR_ENTRY_ERROR: UNKNOWN: unknown error, write
+    com.unity.render-pipelines.core: EBADF: bad file descriptor, copyfile 'C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.render-pipelines.core\Documentation~\Common\images\LensFlareAxisTransform.png' -> 'G:\Other computers\My Laptop (1)\IISc AI\Chess\chess\Library\PackageCache\.tmp-16928-eqgbJu5VTzf2\package\Documentation~\Common\images\LensFlareAxisTransform.png'
+    com.unity.render-pipelines.universal: EBADF: bad file descriptor, copyfile 'C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.render-pipelines.universal\Editor\2D\Converter\URP3DToURP2DReadonlyMaterialConverter.cs' -> 'G:\Other computers\My Laptop (1)\IISc AI\Chess\chess\Library\PackageCache\.tmp-16928-sdQlrS6N13CK\package\Editor\2D\Converter\URP3DToURP2DReadonlyMaterialConverter.cs'
+    com.unity.render-pipelines.universal-config: EBADF: bad file descriptor, copyfile 'C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.render-pipelines.universal-config\Tests.meta' -> 'G:\Other computers\My Laptop (1)\IISc AI\Chess\chess\Library\PackageCache\.tmp-16928-4EZtX9TpyND3\package\Tests.meta'
+    com.unity.searcher: EBADF: bad file descriptor, read
+    com.unity.shadergraph: EBADF: bad file descriptor, copyfile 'C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.shadergraph\Documentation~\Built-In-Blocks.md' -> 'G:\Other computers\My Laptop (1)\IISc AI\Chess\chess\Library\PackageCache\.tmp-16928-fGm3HSezQYRo\package\Documentation~\Built-In-Blocks.md'
+    com.unity.test-framework: EBADF: bad file descriptor, readdir
+    com.unity.test-framework.performance: TAR_ENTRY_ERROR: UNKNOWN: unknown error, write
+    com.unity.timeline: TAR_ENTRY_ERROR: UNKNOWN: unknown error, write
+    com.unity.ugui: EBADF: bad file descriptor, copyfile 'C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Resources\PackageManager\BuiltInPackages\com.unity.ugui\Documentation~\images\Background1.png' -> 'G:\Other computers\My Laptop (1)\IISc AI\Chess\chess\Library\PackageCache\.tmp-16928-I71oHEwKoRkC\package\Documentation~\images\Background1.png'
+    com.unity.visualscripting: TAR_ENTRY_ERROR: UNKNOWN: unknown error, write
+
+# Unity Package Manager Error
+
+An error occurred while resolving packages:
+  One or more packages could not be added to the local file system:
+    com.unity.2d.animation: EBADF: bad file descriptor, fstat
+    com.unity.2d.aseprite: EBADF: bad file descriptor, read
+    com.unity.2d.common: EBADF: bad file descriptor, read
+    com.unity.2d.psdimporter: EBADF: bad file descriptor, fstat
+    com.unity.2d.sprite: EBADF: bad file descriptor, copyfile 'C:\Program Files\Unity\Hub\Editor\6000.5.0f1\Editor\Data\Resources\PackageManager\BuiltInPack...
+
+(For the full error message, see the editor log file located at [G:/Other computers/My Laptop (1)/IISc AI/Chess/chess/Logs/Editor.log])
+
+
+Click on Continue to launch Unity.  Some or all packages may not be imported which may cause compilation errors.
+
+| Continue | Quit |
+
+Exiting without the bug reporter. Application will terminate with return code 1Shut down.

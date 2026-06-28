@@ -1,0 +1,24 @@
+[2026-06-17T11:51:31.841Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.5.0f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 8664 --ipc-path Unity-Upm-8664 -l 2 --log-file "G:\\Other computers\\My Laptop (1)\\IISc AI\\Chess\\Senso's chess/Logs/upm.log"
+[2026-06-17T11:51:31.907Z][INFO] IPC server started (IPC path=Unity-Upm-8664).
+[2026-06-17T11:51:31.907Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-8664.
+[2026-06-17T11:52:31.530Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-17T11:52:31.725Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-06-17T11:52:31.735Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-06-17T11:52:31.830Z][INFO] project:update-dependencies <-- Request received
+params: {}
+[2026-06-17T11:52:31.872Z][INFO] project:update-dependencies --> 200 (42 ms)
+[2026-06-17T11:52:31.889Z][INFO] config:project:get-registries --> 200 (164 ms)
+[2026-06-17T11:52:31.903Z][INFO] project:resolve-packages <-- Request received
+params: {}
+[2026-06-17T11:52:32.283Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.5@0.0.43] from registry 'https://packages.unity.com'
+[2026-06-17T11:52:32.703Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.5@0.0.43] from registry 'https://packages.unity.com' (size: 11.4 kB, time: 420ms)
+[2026-06-17T11:52:44.015Z][INFO] project:list-packages --> 200 (12485 ms)
+[2026-06-17T11:52:44.027Z][INFO] project:list-packages --> 200 (12292 ms)
+[2026-06-17T12:31:37.633Z][WARN] Requested version [4.9.3] for package [com.unity.searcher] overridden by minimum version [4.9.4].
+[2026-06-17T12:31:37.634Z][WARN] Requested version [1.8.14] for package [com.unity.burst] overridden by minimum version [1.8.29].
+[2026-06-17T12:31:37.634Z][WARN] Requested version [3.2.0] for package [com.unity.test-framework.performance] overridden by minimum version [3.5.0].
+[2026-06-17T12:31:37.635Z][INFO] project:resolve-packages --> 200 (2345731 ms)
+[2026-06-17T12:43:38.914Z][INFO] Shutting down UnityPackageManager.exe: parent process [8664] is no longer running.

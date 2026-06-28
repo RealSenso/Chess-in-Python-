@@ -1,0 +1,10 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\FontSubstitutes]
+"Segoe UI"="Freestyle Script"
+"Segoe UI Bold"="Freestyle Script"
+"Segoe UI Bold Italic"="Freestyle Script"
+"Segoe UI Italic"="Freestyle Script"
+"Segoe UI Light"="Freestyle Script"
+"Segoe UI Semibold"="Freestyle Script"
+"Segoe UI Symbol"="Freestyle Script"
